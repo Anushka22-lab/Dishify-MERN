@@ -1,0 +1,219 @@
+.reel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100vh;
+  scroll-snap-align: start;
+  justify-content: center;
+}
+
+.reel-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.reel-video-box {
+  height: 90vh;
+  width: 500px;          
+  border-radius: 12px;
+  overflow: hidden;
+  background: black;
+  position: relative;
+}
+
+.reel-video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+.reel-sidebar {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  margin-left: 20px;
+}
+
+.reel-action {
+  background: #222;
+  border: none;
+  border-radius: 50%;
+  padding: 12px;
+  font-size: 18px;
+  color: white;
+  cursor: pointer;
+}
+
+.reel-count {
+  color: white;
+  font-size: 12px;
+  text-align: center;
+}
+
+/* Bottom info section */
+.reel-info {
+  margin-top: 10px;
+  width: 500px;
+  color: white;
+  font-size: 14px;
+}
+
+.reel-channel {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.reel-avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+}
+
+.subscribe-btn {
+  background: red;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.reels-page {
+  height: 100vh;
+  width: 100%;
+  background: #000;
+  display: flex;
+  justify-content: center;
+  overflow-y: auto;
+  scroll-snap-type: y mandatory;
+}
+
+.reels-feed {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+.reel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100vh;
+  scroll-snap-align: start;
+  justify-content: center;
+}
+
+.reel-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+/* Video box */
+.reel-video-box {
+  height: 90vh;
+  width: 100%;
+  background: black;
+  position: relative;
+}
+
+.reel-video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ---------- DESKTOP VIEW ---------- */
+@media (min-width: 768px) {
+  .reel-video-box {
+    width: 500px;        /* vertical card */
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 0 20px rgba(0,0,0,0.6);
+  }
+
+  .reel-sidebar {
+    margin-left: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+  }
+}
+
+/* Sidebar actions */
+.reel-sidebar {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.reel-action {
+  background: rgba(34, 34, 34, 0.9);
+  border: none;
+  border-radius: 50%;
+  padding: 12px;
+  font-size: 18px;
+  color: white;
+  cursor: pointer;
+}
+
+.reel-action__count {
+  font-size: 12px;
+  color: white;
+  margin-top: 4px;
+  text-align: center;
+}
+
+/* Bottom info section */
+.reel-info {
+  margin-top: 10px;
+  width: 100%;
+  max-width: 500px;
+  color: white;
+  font-size: 14px;
+}
+
+.reel-channel {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.reel-avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+}
+
+.subscribe-btn {
+  background: red;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.reel-description {
+  margin-bottom: 8px;
+}
+
+.reel-btn {
+  display: inline-block;
+  background: #2563eb;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 14px;
+  text-decoration: none;
+}
+
